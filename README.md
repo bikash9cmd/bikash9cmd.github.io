@@ -15,7 +15,7 @@ Personal portfolio of Bikash Kushwaha, an AI engineer in Kathmandu, Nepal, who b
 | **Experience** | Roles across machine learning, AI training, data engineering and solutions architecture |
 | **About & contact** | Background and how to get in touch |
 
-Each case study links to its source repository on [GitHub](https://github.com/bikash9cmd).
+Five of the six case studies link to their source repositories on [GitHub](https://github.com/bikash9cmd).
 
 ## Built with
 
