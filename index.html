@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bikash Kushwaha — AI Engineer</title>
-<meta name="description" content="Bikash Kushwaha, AI Engineer in Kathmandu. ML and LLM systems on AWS that are measured, guarded and ready to roll back.">
+<title>Bikash Kushwaha — Cloud &amp; AI Engineer</title>
+<meta name="description" content="Bikash Kushwaha, Cloud &amp; AI Engineer in Kathmandu. AI services on AWS shipped with Terraform, CI/CD, canary releases and monitoring.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -261,13 +261,37 @@ footer{background:var(--paper);color:var(--ink);border-top:1px solid rgba(10,10,
   <div class="wrap">
     <div class="work-head">
       <h2 class="serif split">Selected work</h2>
-      <p class="fade">Power grids, air quality, monsoon rain, earthquakes and banking. Every project is measured against a baseline, not a feeling.</p>
+      <p class="fade">First, three AI services shipped on AWS the DevOps way. Then power grids, air quality, monsoon rain, earthquakes and banking. Every project is measured, not described.</p>
     </div>
 
     <div class="cards">
+      <a class="card fade" href="https://github.com/bikash9cmd/launchpad-cicd-aws">
+        <svg class="art" data-art="pipeline" aria-hidden="true"></svg>
+        <span class="num">01</span><span class="tag">DevOps · CI/CD</span>
+        <h3>Launchpad: safe releases on AWS</h3>
+        <p>A Terraform module and GitHub Actions pipeline that ships serverless APIs dev → prod through a canary release, with keyless OIDC auth and CloudWatch alarms.</p>
+        <div class="metric"><strong>Auto rollback</strong><span>a bad version gets 10% of traffic, trips the alarm, and is pulled back with no human in the loop</span></div>
+        <span class="more">View on GitHub <span>→</span></span>
+      </a>
+      <a class="card fade" href="https://github.com/bikash9cmd/sahayak-rag-llmops">
+        <svg class="art" data-art="gate" aria-hidden="true"></svg>
+        <span class="num">02</span><span class="tag">GenAI · LLMOps</span>
+        <h3>Sahayak: RAG with an eval gate</h3>
+        <p>An Amazon Bedrock policy assistant with Guardrails and cited answers. A golden-set evaluation runs in CI and blocks any prod deploy that answers worse.</p>
+        <div class="metric"><strong>27 / 27 passing</strong><span>golden-set cases in CI before prod, with jailbreaks blocked by Guardrails</span></div>
+        <span class="more">View on GitHub <span>→</span></span>
+      </a>
+      <a class="card fade" href="https://github.com/bikash9cmd/oncall-buddy-aws">
+        <svg class="art" data-art="alarm" aria-hidden="true"></svg>
+        <span class="num">03</span><span class="tag">AIOps · Event-driven</span>
+        <h3>On-Call Buddy: AI incident summaries</h3>
+        <p>When an alarm fires, EventBridge triggers a Lambda that gathers metrics, redacted logs and recent deploys, and Bedrock writes the incident summary.</p>
+        <div class="metric"><strong>Never silent</strong><span>rule-based fallback if the model fails, retries and a dead-letter queue if the Lambda fails</span></div>
+        <span class="more">View on GitHub <span>→</span></span>
+      </a>
       <a class="card fade" href="https://github.com/bikash9cmd/electricity-demand-forecast-mlops">
         <svg class="art" data-art="grid" aria-hidden="true"></svg>
-        <span class="num">01</span><span class="tag">Forecasting · MLOps</span>
+        <span class="num">04</span><span class="tag">Forecasting · MLOps</span>
         <h3>Bijuli: Nepal grid demand</h3>
         <p>Day-ahead hourly electricity forecasts with a model registry, shadow rollout, automatic rollback and drift monitoring.</p>
         <div class="metric"><strong>3.27% MAPE</strong><span>over 23,184 walk-forward forecasts, vs 4.68% for the best naive baseline</span></div>
@@ -275,15 +299,15 @@ footer{background:var(--paper);color:var(--ink);border-top:1px solid rgba(10,10,
       </a>
       <a class="card fade" href="https://github.com/bikash9cmd/air-quality-forecast-kathmandu">
         <svg class="art" data-art="air" aria-hidden="true"></svg>
-        <span class="num">02</span><span class="tag">Forecasting · Serverless</span>
+        <span class="num">05</span><span class="tag">Forecasting · Serverless</span>
         <h3>Hawa: Kathmandu air</h3>
         <p>Hourly next-day PM2.5 forecasts with alerts in English and Nepali.</p>
         <div class="metric"><strong>40% fewer misses</strong><span>on bad-air days, and 15% lower error than the best naive forecast</span></div>
         <span class="more">View on GitHub <span>→</span></span>
       </a>
-      <a class="card fade" href="https://github.com/bikash9cmd/bilingual-rainfall-rag-assistant">
+      <a class="card fade" href="https://github.com/bikash9cmd/monsoon-rainfall-lakehouse-nepal">
         <svg class="art" data-art="rain" aria-hidden="true"></svg>
-        <span class="num">03</span><span class="tag">Lakehouse · GenAI</span>
+        <span class="num">06</span><span class="tag">Lakehouse · GenAI</span>
         <h3>Barsha + Sodhnus: monsoon data</h3>
         <p>A serverless lakehouse over 67,215 station-days of rainfall (1976–2025), with a Nepali/English Bedrock assistant on top, for about $1.20 a month.</p>
         <div class="metric"><strong>97% caught</strong><span>wrong answers stopped by a deterministic checker in a 350-case adversarial test</span></div>
@@ -291,7 +315,7 @@ footer{background:var(--paper);color:var(--ink);border-top:1px solid rgba(10,10,
       </a>
       <a class="card fade" href="https://github.com/bikash9cmd/rbac-rag-document-chatbot">
         <svg class="art" data-art="rag" aria-hidden="true"></svg>
-        <span class="num">04</span><span class="tag">RAG · Security</span>
+        <span class="num">07</span><span class="tag">RAG · Security</span>
         <h3>Gopya: secure company RAG</h3>
         <p>Role-based access enforced inside the vector query, with PII redaction and prompt-injection guards.</p>
         <div class="metric"><strong>0 leaks / 45 attacks</strong><span>and the right document in the top 4 for all 69 test questions</span></div>
@@ -299,7 +323,7 @@ footer{background:var(--paper);color:var(--ink);border-top:1px solid rgba(10,10,
       </a>
       <a class="card fade" href="https://github.com/bikash9cmd/earthquake-safety-checkin-nepal">
         <svg class="art" data-art="quake" aria-hidden="true"></svg>
-        <span class="num">05</span><span class="tag">Cloud architecture</span>
+        <span class="num">08</span><span class="tag">Cloud architecture</span>
         <h3>Surakshit: earthquake check-in</h3>
         <p>A multi-region, queue-first service for the ten minutes after a quake, with alert thresholds backtested on 88 earthquakes.</p>
         <div class="metric"><strong>0% lost</strong><span>check-ins in a 15-million-user simulation, vs 45% for the naive design</span></div>
@@ -307,7 +331,7 @@ footer{background:var(--paper);color:var(--ink);border-top:1px solid rgba(10,10,
       </a>
       <a class="card fade" href="#contact" data-scroll>
         <svg class="art" data-art="shield" aria-hidden="true"></svg>
-        <span class="num">06</span><span class="tag">Banking AI · Asterdio</span>
+        <span class="num">09</span><span class="tag">Banking AI · Asterdio</span>
         <h3>A privacy shield for banks</h3>
         <p>Three working prototypes for Nepali banks (KYC updates, AML alert triage, credit review) behind a shield that blocks any upload failing a PII leak test.</p>
         <div class="metric"><strong>8 identifiers tokenised</strong><span>with maker-checker approval and a full audit trail</span></div>
@@ -554,6 +578,9 @@ footer{background:var(--paper);color:var(--ink);border-top:1px solid rgba(10,10,
   const S = 'rgba(237,233,224,', W = 600, H = 600;
   function el(tag, attrs, parent){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; }
   const arts = {
+    pipeline(svg){ const st = 5, y = H*0.17; for (let i = 0; i < st; i++) { const x = 50 + i*(W-100)/(st-1); if (i) el('line', { x1: x - (W-100)/(st-1) + 22, y1: y, x2: x - 22, y2: y, stroke: S + '0.35)', 'stroke-width': 2 }, svg); el('circle', { cx: x, cy: y, r: 18, fill: i === st-1 ? '#D8B47A' : 'none', stroke: S + '0.6)', 'stroke-width': 2, opacity: i === st-1 ? 0.7 : 1 }, svg); } for (let k = 0; k < 60; k++) el('circle', { cx: (rnd()*W).toFixed(1), cy: (y - 60 + rnd()*120).toFixed(1), r: (0.6 + rnd()*1.6).toFixed(2), fill: S + (0.1 + rnd()*0.3).toFixed(2) + ')' }, svg); },
+    gate(svg){ for (let i = 0; i < 27; i++) { const c = i % 9, r = Math.floor(i / 9); el('rect', { x: 50 + c*((W-100)/9), y: 60 + r*34, width: (W-100)/9 - 10, height: 22, rx: 3, fill: '#D8B47A', opacity: 0.35 + rnd()*0.3 }, svg); } el('line', { x1: 40, y1: 180, x2: W-40, y2: 180, stroke: S + '0.5)', 'stroke-width': 2, 'stroke-dasharray': '6 6' }, svg); },
+    alarm(svg){ let d = ''; for (let x = 0; x <= W; x += 3) { const u = x / W, spike = u > 0.62 && u < 0.7 ? 120 : 0; const y = 170 - 12*Math.sin(x*0.05) - rnd()*8 - spike*0.8; d += (x ? 'L' : 'M') + x + ' ' + y.toFixed(1); } el('path', { d, fill: 'none', stroke: S + '0.6)', 'stroke-width': 1.5 }, svg); el('line', { x1: 0, y1: 115, x2: W, y2: 115, stroke: '#D8B47A', 'stroke-width': 1.5, 'stroke-dasharray': '8 6', opacity: 0.7 }, svg); },
     grid(svg){ // forecast vs actual load curve with band
       let a = '', f = '', up = '', lo = '';
       for (let x = 0; x <= W; x += 6) {
